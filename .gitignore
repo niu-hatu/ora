@@ -1,0 +1,12 @@
+# build output
+build/
+target/
+dist/
+*.pbw
+*.pbb
+sdk/
+# local secrets
+app/src/pkjs/config.local.js
+sdk.lock.json.bak
+pbx/target/
+app/secret.key

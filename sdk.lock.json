@@ -1,0 +1,21 @@
+{
+  "sdk": {
+    "release": "4.44",
+    "header_version": { "major": 5, "minor": 110 },
+    "sdk_core": {
+      "url": "https://sdk.repebble.com/releases/4.44/sdk-core.tar.gz",
+      "sha256": "f9ce98a335edb3a2b172a4432978bb03f7d434818ac87941486cb8e3b8003fd7",
+      "size": 50227803
+    },
+    "slice": "sdk/4.44: gabbro and emery include/lib, common include/tools/pebble_app.ld.template",
+    "toolchain": {
+      "manager": "scoop",
+      "package": "gcc-arm-none-eabi",
+      "version": "15.2.rel1",
+      "gcc": "15.2.1",
+      "path": "~/scoop/apps/gcc-arm-none-eabi/current/bin"
+    }
+  },
+  "platforms": ["gabbro", "emery"],
+  "protocol_reference": { "libpebble2": "unpinned until Step 2" }
+}

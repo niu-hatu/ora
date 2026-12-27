@@ -1,0 +1,112 @@
+{
+  "name": "pbxchat",
+  "author": "Xiaoxu Niu",
+  "version": "1.2.1",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Ora",
+    "uuid": "10ef743a-5db6-4d08-bc69-0c37ca04039d",
+    "projectType": "native",
+    "sdkVersion": "3",
+    "enableMultiJS": false,
+    "manifestVersion": 2,
+    "targetPlatforms": [
+      "gabbro",
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "configPage": "config.html",
+    "usesPermissions": [
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "generativelanguage.googleapis.com"
+          ]
+        },
+        "reason": "To send your question to Gemini and show the answer",
+        "required": true
+      },
+      {
+        "name": "ReadWatchSettings",
+        "reason": "To match your system accent colour in the app",
+        "required": false
+      },
+      {
+        "name": "ReadApps",
+        "reason": "To find the app you ask the watch to open",
+        "required": false
+      },
+      {
+        "name": "LaunchApps",
+        "reason": "To open apps and watchfaces you ask for",
+        "required": false
+      },
+      {
+        "name": "ReadMusic",
+        "reason": "To check what is playing",
+        "required": false
+      },
+      {
+        "name": "ControlMusic",
+        "reason": "To play, pause and skip music you ask for",
+        "required": false
+      },
+      {
+        "name": "ShowNotifications",
+        "reason": "To show the notification you ask for",
+        "required": false
+      },
+      {
+        "name": "Timeline",
+        "reason": "To add a reminder pin you ask for",
+        "required": false
+      },
+      {
+        "name": "WriteWatchSettings",
+        "reason": "To change the watch setting you ask for",
+        "required": false
+      },
+      {
+        "name": "Location",
+        "reason": "To include your area and local weather in answers",
+        "required": false
+      },
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "api.open-meteo.com"
+          ]
+        },
+        "reason": "To look up the weather where you are",
+        "required": false
+      }
+    ],
+    "messageKeys": [
+      "ASK",
+      "REPLY",
+      "SEQ",
+      "DONE",
+      "ERR",
+      "ACCENT",
+      "RID"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "APP_ICON",
+          "file": "icon.png",
+          "menuIcon": true
+        }
+      ]
+    }
+  }
+}
